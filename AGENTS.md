@@ -23,7 +23,7 @@
 |---|---|---|
 | **Frontend** | HTML5 / CSS3 / JavaScript (ES6+) | 프레임워크 없음 (Vanilla JS) |
 | **Backend** | Python 3.11+ / FastAPI / Uvicorn / Pydantic | Swagger UI(`/docs`) 제공 |
-| **AI / LLM** | `langchain`, `langchain-upstage` | Upstage Solar-Pro4 (`model="solar-Pro4"`) |
+| **AI / LLM** | `langchain`, `langchain-upstage` | Upstage Solar-Pro4 (`model="solar-pro4"`) |
 | **환경 변수** | `python-dotenv` | `.env` 파일의 `UPSTAGE_API_KEY` 사용 |
 | **배포** | GitHub / Vercel | 프론트엔드 및 백엔드 배포 |
 
@@ -119,3 +119,8 @@ biztalk_antigravity/
 - **완료 체크리스트 갱신**: 구현이 완료된 사항은 `PRD_업무말투변환기.md`의 **`2. 완료 체크리스트`** 항목에 모두 체크표시(`[x]`)를 하여 완료되었음을 반드시 표시합니다.
 - **단계별 구현 순서 갱신**: `PRD_업무말투변환기.md`의 **`8. 단계별 구현 순서`** 에서도 단계별(`STEP 1`~`STEP 4`) 구현이 완료될 때마다 체크표시(`[x]`)를 하여 완료되었음을 반드시 표시합니다.
 - **최소 변경 원칙**: 문서를 업데이트할 때는 실제 변경된 사항과 관련된 항목만 정확하게 수정합니다.
+
+
+### 7. Plan 수립한 결과를 plans/ 폴더에 md 형식으로 저장하세요
+* 단계별 구현을 요청하면 먼저 단계별 plan markdown 문서를 @plans/ 폴더 아래에 작성하세요
+* plan을 작성하고 확인을 받으세요.
